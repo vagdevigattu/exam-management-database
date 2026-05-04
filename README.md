@@ -27,11 +27,11 @@ This database helps **automate and streamline** the entire examination process â
 
 ##  Contributors
 
-- **Vaishnavi Nalla**  
-  Roll No: 23CSB0A42
-
 - **Vagdevi Gattu**  
   Roll No: 23CSB0A26
+  
+- **Vaishnavi Nalla**  
+  Roll No: 23CSB0A42
 
 ##  Department
 
